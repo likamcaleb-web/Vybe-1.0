@@ -1,0 +1,8 @@
+{
+  "name": "VYBE",
+  "description": "VYBE — Find Your Vibe. A modern social networking platform for content sharing, stories, short-form video, discovery, and real-time messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
